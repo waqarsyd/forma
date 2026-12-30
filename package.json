@@ -83,7 +83,7 @@
     "@vitest/coverage-v8": "^5.1.1",
     "esbuild": "^0.28.2",
     "fake-indexeddb": "^6.2.8",
-    "firebase-tools": "^15.37.0",
+    "firebase-tools": "^16.0.1",
     "jsdom": "^31.0.1",
     "onnxruntime-node": "1.30.0",
     "tailwindcss": "^4.1.14",
